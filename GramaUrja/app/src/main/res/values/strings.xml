@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Urja</string>
+    <!-- Replace this value with your actual Web Client ID from Firebase Console
+         Go to: Firebase Console → Project Settings → General → Your apps → Web client (auto created) -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+</resources>
